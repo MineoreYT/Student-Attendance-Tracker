@@ -1,0 +1,19 @@
+/* css/style.css - simple clean styles */
+*{box-sizing:border-box;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;}
+body{margin:0;background:#f4f6f8;color:#222}
+.container{max-width:920px;margin:30px auto;padding:16px}
+header{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+header h1{margin:0;font-size:20px}
+nav a{margin-left:12px;text-decoration:none;color:#0077cc}
+.card{background:#fff;padding:18px;border-radius:8px;box-shadow:0 6px 18px rgba(18,20,23,0.06)}
+table{width:100%;border-collapse:collapse;margin-top:12px}
+th,td{padding:10px;border-bottom:1px solid #eee;text-align:left}
+label{display:block;margin-top:8px;margin-bottom:6px}
+input[type=text], input[type=date], input[type=number]{width:100%;padding:8px;border:1px solid #ddd;border-radius:6px}
+button{margin-top:12px;padding:10px 14px;border-radius:8px;border:0;cursor:pointer;background:#ff7a00;color:#fff}
+.notice{padding:10px;border-radius:6px;margin-bottom:12px}
+.notice.success{background:#e6ffef;border:1px solid #9fe6c7}
+.notice.error{background:#fff1f0;border:1px solid #f3c0c0}
+.students-list{margin-top:12px}
+footer{margin-top:18px;text-align:center;color:#666}
+@media (max-width:640px){.container{padding:10px}}
