@@ -1,5 +1,5 @@
 <?php
-// add_student.php - add new student
+
 
 // Load DB connection
 require_once __DIR__ . '/includes/db.php';
@@ -70,3 +70,4 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 </div>
 </body>
 </html>
+
