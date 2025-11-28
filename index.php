@@ -1,5 +1,5 @@
 <?php
-// index.php - simplified version without login
+
 
 // Load DB connection
 require_once __DIR__ . '/includes/db.php';
@@ -70,3 +70,4 @@ try {
   </div>
 </body>
 </html>
+
